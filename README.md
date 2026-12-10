@@ -9,4 +9,4 @@
 Тема: Робота з системою контролю версій Git.
 Публікація сайту через GitHub Pages.
 
-[Мій сайт](https://LOGIN.github.io/lab8-rolia/)
+[Мій сайт](https://dimrolia-bit.github.io/oki-2026-lab8/)
